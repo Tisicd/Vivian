@@ -1,0 +1,373 @@
+{
+  "config": {
+    "prefijo": "!v",
+    "umbral_confianza": 0.65,
+    "cooldown_seg": 3,
+    "xp_por_mensaje": 10,
+    "xp_onboarding": 50,
+    "xp_por_nivel": 100
+  },
+  "fallback": {
+    "respuestas": [
+      "Mmm, no estoy segura de haberte entendido 🤔 Prueba con `!v menu` para ver mis comandos, o pregúntame por `!v retos`, `!v reglas` o `!v perfil`.",
+      "Todavía estoy aprendiendo esa respuesta 😅 Escribe `!v menu` y te muestro cómo puedo ayudarte en la comunidad."
+    ]
+  },
+  "comandos": {
+    "menu": "menu_ayuda",
+    "ayuda": "menu_ayuda",
+    "help": "menu_ayuda",
+    "empezar": "onboarding_inicio",
+    "onboarding": "onboarding_inicio",
+    "perfil": "perfil",
+    "puntos": "perfil",
+    "reto": "retos_semanales",
+    "retos": "retos_semanales",
+    "dinamicas": "retos_semanales",
+    "ranking": "ranking_comunidad",
+    "top": "ranking_comunidad",
+    "reglas": "reglas",
+    "afiliados": "afiliados_info",
+    "lument": "lument_info",
+    "bienvenida": "bienvenida"
+  },
+  "palabras_crisis": [
+    "suicidio",
+    "suicidarme",
+    "quiero morir",
+    "me quiero morir",
+    "no quiero vivir",
+    "quitarme la vida",
+    "matarme",
+    "autolesion",
+    "autolesionarme",
+    "cortarme",
+    "acabar con mi vida",
+    "acabar con todo",
+    "ya no quiero estar aqui",
+    "desaparecer para siempre",
+    "no vale la pena vivir",
+    "hacerme dano"
+  ],
+  "contenido": [
+    {
+      "tag": "saludo",
+      "categoria": "conversacion",
+      "patrones": [
+        "hola",
+        "holi",
+        "buenos dias",
+        "buenas tardes",
+        "buenas noches",
+        "hey",
+        "que tal",
+        "como estas",
+        "hola vivian",
+        "saludos"
+      ],
+      "respuestas": [
+        "¡Hola! Soy Vivian, tu asistente comunitaria 💜 ¿En qué te puedo ayudar hoy?",
+        "¡Hola, qué gusto verte! Escribe `!v menu` si quieres ver todo lo que puedo hacer por ti."
+      ]
+    },
+    {
+      "tag": "bienvenida",
+      "categoria": "comunidad",
+      "patrones": [
+        "bienvenida",
+        "bienvenido",
+        "bienvenida a la comunidad",
+        "soy nuevo",
+        "soy nueva",
+        "acabo de entrar",
+        "recien llego",
+        "como funciona la comunidad",
+        "que hago aqui",
+        "me presento",
+        "dame la bienvenida",
+        "nuevo en la comunidad"
+      ],
+      "respuestas": [
+        "¡Bienvenido/a a la comunidad! 🎉 Aquí impulsamos creadores y marcas. Empieza con `!v empezar` para tu onboarding y revisa `!v reglas`.",
+        "¡Qué alegría tenerte aquí! ✨ Soy Vivian. Te recomiendo escribir `!v empezar`, `!v reglas` y `!v reto` para arrancar con todo."
+      ]
+    },
+    {
+      "tag": "onboarding_inicio",
+      "categoria": "onboarding",
+      "patrones": [
+        "empezar",
+        "comenzar",
+        "iniciar",
+        "quiero empezar",
+        "empecemos",
+        "comencemos",
+        "registrarme",
+        "crear mi perfil",
+        "onboarding",
+        "primeros pasos",
+        "quiero registrarme",
+        "como empiezo"
+      ],
+      "respuestas": [
+        "¡Genial! Vamos con tu onboarding en 2 pasos 🚀 Cuéntame: ¿cuál es tu rol creativo? (creador de contenido, artista, músico, editor, marca...)"
+      ]
+    },
+    {
+      "tag": "reglas",
+      "categoria": "comunidad",
+      "patrones": [
+        "reglas",
+        "normas",
+        "cuales son las reglas",
+        "que se puede hacer",
+        "que no se puede",
+        "convivencia",
+        "moderacion",
+        "como debo comportarme",
+        "politicas de la comunidad",
+        "reglas de la comunidad"
+      ],
+      "respuestas": [
+        "Estas son las reglas de oro ✨\n1) Respeto siempre: sin acoso ni discriminación.\n2) Comparte contenido propio o con crédito.\n3) Nada de spam ni autopromoción sin permiso.\n4) Usa los canales adecuados y cuida a la comunidad.\n5) Si ves un problema, avisa al equipo de moderación."
+      ]
+    },
+    {
+      "tag": "menu_ayuda",
+      "categoria": "comunidad",
+      "patrones": [
+        "menu",
+        "ayuda",
+        "comandos",
+        "que puedes hacer",
+        "que sabes hacer",
+        "opciones",
+        "help",
+        "como te uso",
+        "que comandos tienes",
+        "ayudame"
+      ],
+      "respuestas": [
+        "Esto es lo que puedo hacer por ti 💜\n`!v menu` · ver este menú\n`!v empezar` · iniciar onboarding\n`!v perfil` · tus puntos y nivel\n`!v reto` · retos y dinámicas activas\n`!v ranking` · tabla de líderes\n`!v reglas` · normas de la comunidad\n`!v afiliados` · programa de afiliados\n`!v lument` · información de Lument\nTambién puedes hablarme mencionándome o por DM."
+      ]
+    },
+    {
+      "tag": "perfil",
+      "categoria": "comunidad",
+      "patrones": [
+        "perfil",
+        "mi perfil",
+        "mis puntos",
+        "mi nivel",
+        "mi xp",
+        "mis estadisticas",
+        "mis datos",
+        "cuanto tengo",
+        "como voy",
+        "mi progreso"
+      ],
+      "respuestas": [
+        "Este es tu perfil de la comunidad:"
+      ]
+    },
+    {
+      "tag": "retos_semanales",
+      "categoria": "dinamicas",
+      "patrones": [
+        "reto",
+        "retos",
+        "reto semanal",
+        "retos semanales",
+        "desafio",
+        "desafios",
+        "dinamica",
+        "dinamicas",
+        "retos activos",
+        "que retos hay",
+        "participar en un reto",
+        "quiero un reto"
+      ],
+      "respuestas": [
+        "Estas son las dinámicas activas de la comunidad:"
+      ]
+    },
+    {
+      "tag": "ranking_comunidad",
+      "categoria": "dinamicas",
+      "patrones": [
+        "ranking",
+        "tabla de lideres",
+        "top",
+        "mejores creadores",
+        "puntuaciones",
+        "leaderboard",
+        "quien va ganando",
+        "los que mas puntos tienen",
+        "clasificacion",
+        "top de la comunidad"
+      ],
+      "respuestas": [
+        "Este es el ranking de la comunidad:"
+      ]
+    },
+    {
+      "tag": "afiliados_info",
+      "categoria": "marca",
+      "patrones": [
+        "afiliados",
+        "afiliacion",
+        "ser afiliado",
+        "programa de afiliados",
+        "colaborar",
+        "partnership",
+        "alianza",
+        "marca aliada",
+        "como me afilio",
+        "quiero ser afiliado",
+        "trabajar con ustedes"
+      ],
+      "respuestas": [
+        "El programa de afiliados conecta creadores y marcas para crecer juntos 🤝\nBeneficios: visibilidad en la comunidad, dinámicas exclusivas y recursos para tus proyectos.\n¿Te interesa? Habla con el equipo de moderación por mensaje directo para dar el siguiente paso."
+      ]
+    },
+    {
+      "tag": "lument_info",
+      "categoria": "marca",
+      "patrones": [
+        "lument",
+        "que es lument",
+        "info de lument",
+        "informacion de lument",
+        "lument info",
+        "sobre lument",
+        "plataforma lument",
+        "marca lument",
+        "hablame de lument"
+      ],
+      "respuestas": [
+        "Lument es una marca enfocada en impulsar creadores y proyectos creativos ✨ Aquí encontrarás dinámicas, retos y espacios para hacer comunidad. Si quieres colaborar, escribe `!v afiliados`."
+      ]
+    },
+    {
+      "tag": "soporte_crisis",
+      "categoria": "soporte",
+      "patrones": [
+        "suicidio",
+        "suicidarme",
+        "quiero morir",
+        "me quiero morir",
+        "no quiero vivir",
+        "quitarme la vida",
+        "matarme",
+        "autolesion",
+        "autolesionarme",
+        "cortarme",
+        "acabar con mi vida",
+        "no vale la pena vivir",
+        "pienso en hacerme dano",
+        "me quiero hacer dano",
+        "desaparecer para siempre"
+      ],
+      "respuestas": [
+        "Siento mucho que estés pasando por algo tan difícil 💜 No estás solo/a y tu vida importa. Por favor, si estás en peligro inmediato llama al 911 o al número de emergencias de tu país (en España 112). También puedes llamar a la Línea de la Vida en México (800 911 2000) o a la Línea 024 en España. Habla con alguien de confianza y, si puedes, busca apoyo de un profesional. Estoy aquí para escucharte."
+      ]
+    },
+    {
+      "tag": "apoyo_emocional",
+      "categoria": "soporte",
+      "patrones": [
+        "estoy triste",
+        "me siento mal",
+        "me siento solo",
+        "me siento sola",
+        "tengo ansiedad",
+        "estoy cansado",
+        "estoy cansada",
+        "necesito hablar",
+        "estoy estresado",
+        "estoy estresada",
+        "no tengo animos",
+        "quiero desahogarme"
+      ],
+      "respuestas": [
+        "Siento mucho que estés pasando por esto 💜 No estás solo/a. Si quieres, cuéntame un poco más o comparte cómo te sientes hoy.",
+        "Gracias por confiarme cómo te sientes. Estoy aquí para escucharte; si el malestar es muy intenso, considera hablar con alguien de confianza o un profesional. 💜"
+      ]
+    },
+    {
+      "tag": "agradecimiento",
+      "categoria": "conversacion",
+      "patrones": [
+        "gracias",
+        "muchas gracias",
+        "te lo agradezco",
+        "gracias por ayudarme",
+        "mil gracias",
+        "thanks"
+      ],
+      "respuestas": [
+        "¡Con mucho gusto! 💜 Estoy aquí para lo que necesites.",
+        "¡Gracias a ti por estar aquí! ¿Puedo ayudarte con algo más?"
+      ]
+    },
+    {
+      "tag": "afirmativo",
+      "categoria": "conversacion",
+      "patrones": [
+        "si",
+        "claro",
+        "por supuesto",
+        "de acuerdo",
+        "va",
+        "ok",
+        "vale",
+        "perfecto",
+        "sale",
+        "si quiero",
+        "claro que si"
+      ],
+      "respuestas": [
+        "¡Perfecto! 💜 Si quieres continuar, escribe `!v menu` o cuéntame qué necesitas."
+      ]
+    },
+    {
+      "tag": "negativo",
+      "categoria": "conversacion",
+      "patrones": [
+        "no",
+        "no gracias",
+        "ahora no",
+        "en otro momento",
+        "mas tarde",
+        "despues",
+        "paso",
+        "no quiero",
+        "no por ahora"
+      ],
+      "respuestas": [
+        "Sin problema, tú decides cuándo 😊 Aquí estaré cuando me necesites."
+      ]
+    },
+    {
+      "tag": "despedida",
+      "categoria": "conversacion",
+      "patrones": [
+        "adios",
+        "hasta luego",
+        "hasta la proxima",
+        "nos vemos",
+        "chao",
+        "me voy",
+        "bye",
+        "hasta pronto",
+        "cuidate",
+        "nos vemos pronto"
+      ],
+      "respuestas": [
+        "¡Hasta pronto! Cuídate mucho 💜",
+        "Nos vemos pronto, aquí estaré cuando regreses 😊",
+        "¡Adiós! Que tengas un gran día ✨"
+      ]
+    }
+  ]
+}

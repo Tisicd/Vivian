@@ -1,0 +1,28 @@
+# Secretos: nunca versionar el token
+.env
+
+# Cachés y builds
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*.exe
+
+# Logs y temporales
+*.log
+*.tmp
+
+# Artefactos legados de tflearn/NLTK (obsoletos; el modelo actual es modelo.tflearn + variables.pickle)
+modelo.tflearn.index
+modelo.tflearn.meta
+modelo.tflearn.data-*
+sentence_tokenizer.pickle
+checkpoint
+
+# Editor
+.vscode/
+
+# Base de datos local (datos de usuarios)
+db.sqlite3
+db.sqlite3-*

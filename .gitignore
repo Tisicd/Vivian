@@ -1,0 +1,6 @@
+# Documentación interna local (no versionar)
+_bitacora-vivian/
+
+# Secretos
+.env
+IAVivian/.env
